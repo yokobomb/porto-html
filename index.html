@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hay Studio is a Jakarta-based creative studio crafting 3D design, digital presence, game assets, characters, and web experiences.">
+  <title>Hay Studio - Digital Presence and 3D Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Hay Studio home">
+        <img src="./assets/logo-mark.svg" alt="" class="logo-mark">
+        <img src="./assets/logo-text.svg" alt="Hay Studio" class="logo-text">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-actions" id="primary-menu">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+        <a class="button button-light" href="#contact">Let's Talk</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="hero-content">
+        <h1>We craft digital presence that last</h1>
+        <p>We partner with ambitious teams to shape distinctive identities, strategic foundations, and compelling web presence</p>
+        <a class="button button-dark" href="#contact">Let's Talk</a>
+      </div>
+      <img class="hero-image" src="./assets/hero-characters.png" alt="A cheerful 3D group taking a selfie together">
+    </section>
+
+    <section class="about section" id="about">
+      <h2>About Us</h2>
+      <p>Hello, We are creative studio specializing in 3D design with 10 years of expertise - based in Jakarta, working remote. Let's create!</p>
+    </section>
+
+    <section class="services section" id="services">
+      <h2>What We Do</h2>
+      <div class="service-grid">
+        <article class="service-card">
+          <img src="./assets/service-game-asset.png" alt="A stylized treasure chest game asset">
+          <h3>3D Game Asset</h3>
+        </article>
+        <article class="service-card">
+          <img src="./assets/service-ui-design.png" alt="A colorful 3D game interface scene">
+          <h3>3D UI Design</h3>
+        </article>
+        <article class="service-card">
+          <img src="./assets/service-character.png" alt="A fantasy 3D character in armor">
+          <h3>Character Design</h3>
+        </article>
+        <article class="service-card">
+          <img src="./assets/service-game-design.png" alt="A vibrant 3D game character portrait">
+          <h3>Game Design</h3>
+        </article>
+      </div>
+    </section>
+
+    <section class="work section" id="work">
+      <h2>Our Work</h2>
+      <div class="work-grid">
+        <img src="./assets/work-01.png" alt="3D character wearing a winter hat on an orange background">
+        <img src="./assets/work-02.png" alt="3D character with green headphones on a green background">
+        <img src="./assets/work-03.png" alt="3D character in a dotted green outfit">
+        <img src="./assets/work-04.png" alt="3D character wearing a green cap">
+      </div>
+    </section>
+
+    <section class="cta section" id="contact">
+      <h2>Curious about what we can create together?</h2>
+      <p>Let's bring something extraordinary to life!</p>
+      <a class="button button-dark" href="mailto:hello@haystudio.com">Let's Talk</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="logo" href="#home" aria-label="Hay Studio home">
+      <img src="./assets/logo-mark-footer.svg" alt="" class="logo-mark">
+      <img src="./assets/logo-text.svg" alt="Hay Studio" class="logo-text">
+    </a>
+
+    <div class="footer-links" aria-label="Footer navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
